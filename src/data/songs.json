@@ -1,76 +1,91 @@
 [
   {
-    "title": "Let It Go",
+    "title": "Libérée, délivrée",
+    "originalTitle": "Let It Go",
     "movie": "La Reine des neiges",
     "youtubeId": "L0MK7qz13bU"
   },
   {
-    "title": "A Whole New World",
+    "title": "Ce rêve bleu",
+    "originalTitle": "A Whole New World",
     "movie": "Aladdin",
     "youtubeId": "1at7kKzBYxI"
   },
   {
-    "title": "Circle of Life",
+    "title": "L'Histoire de la vie",
+    "originalTitle": "Circle of Life",
     "movie": "Le Roi lion",
     "youtubeId": "GibiNy4d4gc"
   },
   {
-    "title": "Under the Sea",
+    "title": "Sous l'océan",
+    "originalTitle": "Under the Sea",
     "movie": "La Petite Sirène",
     "youtubeId": "GC_mV1IpjWA"
   },
   {
-    "title": "Be Our Guest",
+    "title": "C'est la fête",
+    "originalTitle": "Be Our Guest",
     "movie": "La Belle et la Bête",
     "youtubeId": "afzmwAKUppU"
   },
   {
-    "title": "I Just Can't Wait to Be King",
+    "title": "Je voudrais déjà être roi",
+    "originalTitle": "I Just Can't Wait to Be King",
     "movie": "Le Roi lion",
     "youtubeId": "l8UFnc85-xM"
   },
   {
-    "title": "Colors of the Wind",
+    "title": "L'Air du vent",
+    "originalTitle": "Colors of the Wind",
     "movie": "Pocahontas",
     "youtubeId": "O9MvdMqKvpU"
   },
   {
-    "title": "Reflection",
+    "title": "Réflexion",
+    "originalTitle": "Reflection",
     "movie": "Mulan",
     "youtubeId": "Y3vXJsk0Vhk"
   },
   {
-    "title": "You'll Be in My Heart",
+    "title": "Toujours dans mon cœur",
+    "originalTitle": "You'll Be in My Heart",
     "movie": "Tarzan",
     "youtubeId": "Mx1MmY1Bb50"
   },
   {
-    "title": "When You Wish Upon a Star",
+    "title": "Quand on prie la bonne étoile",
+    "originalTitle": "When You Wish Upon a Star",
     "movie": "Pinocchio",
     "youtubeId": "9QAMnL9IjhU"
   },
   {
-    "title": "Friend Like Me",
+    "title": "Je suis ton meilleur ami",
+    "originalTitle": "Friend Like Me",
     "movie": "Aladdin",
     "youtubeId": "99Op1TaXmCw"
   },
   {
-    "title": "Part of Your World",
+    "title": "Partir là-bas",
+    "originalTitle": "Part of Your World",
     "movie": "La Petite Sirène",
     "youtubeId": "SXKlJuO07eM"
   },
   {
-    "title": "Go the Distance",
+    "title": "Le monde qui est le mien",
+    "originalTitle": "Go the Distance",
     "movie": "Hercule",
     "youtubeId": "_wOxB1p5UZI"
   },
   {
     "title": "Heigh-Ho",
+    "originalTitle": "Heigh-Ho",
     "movie": "Blanche-Neige et les Sept Nains",
     "youtubeId": "HI0x0KYChq4"
   },
   {
     "title": "Supercalifragilisticexpialidocious",
+    "originalTitle": "Supercalifragilisticexpialidocious",
     "movie": "Mary Poppins",
     "youtubeId": "uZNRzc3hWvE"
   }

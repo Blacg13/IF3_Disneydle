@@ -1,65 +1,25 @@
-import jsonData from "../../data/songs.json";
 import style from "./Quizz.module.css";
-import Guessbox from "./Guessbox";
-import Victory from "./Victory";
-import GuessList from "./GuessList";
-import { pickDaily } from "../../utils/daily";
-import { useDailyGame } from "../../hooks/useDailyGame";
+import { Link } from "react-router-dom";
 
-interface Song {
-  title: string;
-  movie: string;
-  youtubeId: string;
-}
-
-const songs: Song[] = jsonData;
-const titles = songs.map((song) => song.title).sort((a, b) => a.localeCompare(b, "en"));
-
-/** Flou de la vidéo selon le nombre d'erreurs : plus on se trompe, plus l'image se dévoile. */
-const BLUR_STEPS = [28, 20, 14, 9, 5, 2];
-
-const QuizzSongs = () => {
-  const daily = pickDaily(songs, "songs");
-  const { guesses, won, addGuess } = useDailyGame("songs", daily.title);
-  const mistakes = guesses.filter((guess) => guess !== daily.title).length;
-  const blur = won ? 0 : BLUR_STEPS[Math.min(mistakes, BLUR_STEPS.length - 1)];
-
-  return (
-    <>
-      <section className={style.song}>
-        <h2>Quel est le titre de cette chanson (en anglais) ?</h2>
-        <p>
-          Lance la vidéo et écoute. L'image est floue, et elle se dévoile un peu à chaque erreur.
-          {!won && mistakes >= 3 && (
-            <>
-              {" "}
-              Indice : elle vient du film <strong>{daily.movie}</strong>.
-            </>
-          )}
-        </p>
-        <div className={style.player} style={{ filter: `blur(${blur}px)` }}>
-          <iframe
-            src={`https://www.youtube-nocookie.com/embed/${daily.youtubeId}?rel=0`}
-            title={won ? `${daily.title}, ${daily.movie}` : "Chanson mystère"}
-            allow="autoplay; encrypted-media; picture-in-picture"
-            allowFullScreen
-          />
-        </div>
-      </section>
-      {won ? (
-        <Victory answer={`${daily.title} (${daily.movie})`} tries={guesses.length} />
-      ) : (
-        <Guessbox
-          items={titles}
-          guessed={guesses}
-          onGuess={addGuess}
-          label="Titre de la chanson"
-          placeholder="Devine la chanson !"
-        />
-      )}
-      <GuessList guesses={guesses} answer={daily.title} />
-    </>
-  );
-};
+/*
+ * Quiz en pause : pour faire deviner une chanson sans en révéler le titre, il
+ * fallait flouter ou masquer le lecteur YouTube, ce que les conditions
+ * d'utilisation de YouTube interdisent. Les chansons (titres français et
+ * originaux) restent prêtes dans src/data/songs.json pour une future version.
+ */
+const QuizzSongs = () => (
+  <section className={style.song}>
+    <h2>Le quiz Chansons est en pause</h2>
+    <p>
+      Pour te faire deviner une chanson sans dévoiler son titre, il aurait fallu flouter ou cacher la vidéo YouTube.
+      Or les conditions d'utilisation de YouTube interdisent de modifier ou de masquer leur lecteur vidéo.
+    </p>
+    <p>On préfère donc mettre ce quiz de côté en attendant une meilleure idée. Merci de ta patience ✨</p>
+    <p>
+      En attendant, essaie de deviner le <Link to="/characters">personnage</Link> ou la{" "}
+      <Link to="/quotes">citation</Link> du jour !
+    </p>
+  </section>
+);
 
 export default QuizzSongs;

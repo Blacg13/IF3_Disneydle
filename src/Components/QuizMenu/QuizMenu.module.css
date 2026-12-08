@@ -27,3 +27,9 @@
 .daily {
     text-align: center;
 }
+.paused {
+    display: block;
+    font-size: 0.55em;
+    text-align: center;
+    color: inherit;
+}
