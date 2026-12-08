@@ -1,303 +1,466 @@
 {
-"characters": [
+  "characters": [
     {
-    "name": "Mickey Mouse",
-    "clothingColor": "Red",
-    "role": "Protagonist",
-    "parutionYear": 1928,
-    "gender": "Male",
-    "hairColor": "None",
-    "type":"Mouse",
-    "continent": "North America"
+      "name": "Mickey Mouse",
+      "movie": "Steamboat Willie",
+      "clothingColors": [
+        "Rouge"
+      ],
+      "role": "Héros",
+      "parutionYear": 1928,
+      "gender": "Masculin",
+      "hairColors": [
+        "Aucun"
+      ],
+      "species": "Souris",
+      "continent": "Amérique du Nord"
     },
     {
-    "name": "Donald Duck",
-    "clothingColor": "Blue",
-    "role": "Sidekick",
-    "parutionYear": 1934,
-    "gender": "Male",
-    "hairColor": "White",
-    "type": "Bird",
-    "continent": "North America"
+      "name": "Donald Duck",
+      "movie": "Une petite poule avisée",
+      "clothingColors": [
+        "Bleu"
+      ],
+      "role": "Acolyte",
+      "parutionYear": 1934,
+      "gender": "Masculin",
+      "hairColors": [
+        "Aucun"
+      ],
+      "species": "Canard",
+      "continent": "Amérique du Nord"
     },
     {
-    "name": "Cinderella",
-    "clothingColor": "Blue",
-    "role": "Protagonist",
-    "parutionYear": 1950,
-    "gender": "Female",
-    "hairColor": "Blonde",
-    "type": "Human",
-    "continent": "Europe"
+      "name": "Cendrillon",
+      "movie": "Cendrillon",
+      "clothingColors": [
+        "Bleu"
+      ],
+      "role": "Héros",
+      "parutionYear": 1950,
+      "gender": "Féminin",
+      "hairColors": [
+        "Blond"
+      ],
+      "species": "Humain",
+      "continent": "Europe"
     },
     {
-    "name": "Maleficent",
-    "clothingColor": "Black and Purple",
-    "role": "Antagonist",
-    "parutionYear": 1959,
-    "gender": "Female",
-    "hairColor": "Black",
-    "type": "Dark Fairy",
-    "continent": "Europe"
+      "name": "Maléfique",
+      "movie": "La Belle au bois dormant",
+      "clothingColors": [
+        "Noir",
+        "Violet"
+      ],
+      "role": "Méchant",
+      "parutionYear": 1959,
+      "gender": "Féminin",
+      "hairColors": [
+        "Aucun"
+      ],
+      "species": "Fée",
+      "continent": "Europe"
     },
     {
-    "name": "Mulan",
-    "clothingColor": "Green and Blue",
-    "role": "Protagonist",
-    "parutionYear": 1998,
-    "gender": "Female",
-    "hairColor": "Black",
-    "type": "Human",
-    "continent": "Asia"
+      "name": "Mulan",
+      "movie": "Mulan",
+      "clothingColors": [
+        "Vert",
+        "Bleu"
+      ],
+      "role": "Héros",
+      "parutionYear": 1998,
+      "gender": "Féminin",
+      "hairColors": [
+        "Noir"
+      ],
+      "species": "Humain",
+      "continent": "Asie"
     },
     {
-    "name": "Simba",
-    "clothingColor": "Golden",
-    "role": "Protagonist",
-    "parutionYear": 1994,
-    "gender": "Male",
-    "hairColor": "Golden",
-    "type": "Lion",
-    "continent": "Africa"
+      "name": "Simba",
+      "movie": "Le Roi lion",
+      "clothingColors": [
+        "Doré"
+      ],
+      "role": "Héros",
+      "parutionYear": 1994,
+      "gender": "Masculin",
+      "hairColors": [
+        "Roux"
+      ],
+      "species": "Lion",
+      "continent": "Afrique"
     },
     {
-    "name": "Ariel",
-    "clothingColor": "Purple and Green",
-    "role": "Protagonist",
-    "parutionYear": 1989,
-    "gender": "Female",
-    "hairColor": "Red",
-    "type": "Mermaid",
-    "continent": "Europe"
+      "name": "Ariel",
+      "movie": "La Petite Sirène",
+      "clothingColors": [
+        "Violet",
+        "Vert"
+      ],
+      "role": "Héros",
+      "parutionYear": 1989,
+      "gender": "Féminin",
+      "hairColors": [
+        "Roux"
+      ],
+      "species": "Sirène",
+      "continent": "Europe"
     },
     {
-    "name": "Elsa",
-    "clothingColor": "Blue",
-    "role": "Protagonist",
-    "parutionYear": 2013,
-    "gender": "Female",
-    "hairColor": "Blonde",
-    "type": "Magical Human",
-    "continent": "Europe"
+      "name": "Elsa",
+      "movie": "La Reine des neiges",
+      "clothingColors": [
+        "Bleu"
+      ],
+      "role": "Héros",
+      "parutionYear": 2013,
+      "gender": "Féminin",
+      "hairColors": [
+        "Blond"
+      ],
+      "species": "Humain magique",
+      "continent": "Europe"
     },
     {
-    "name": "Aladdin",
-    "clothingColor": "Purple and White",
-    "role": "Protagonist",
-    "parutionYear": 1992,
-    "gender": "Male",
-    "hairColor": "Black",
-    "type": "Human",
-    "continent": "Asia"
+      "name": "Aladdin",
+      "movie": "Aladdin",
+      "clothingColors": [
+        "Violet",
+        "Blanc"
+      ],
+      "role": "Héros",
+      "parutionYear": 1992,
+      "gender": "Masculin",
+      "hairColors": [
+        "Noir"
+      ],
+      "species": "Humain",
+      "continent": "Asie"
     },
     {
-    "name": "Genie",
-    "clothingColor": "Blue",
-    "role": "Sidekick",
-    "parutionYear": 1992,
-    "gender": "Male",
-    "hairColor": "Black",
-    "type": "Genie",
-    "continent": "Asia"
+      "name": "Le Génie",
+      "movie": "Aladdin",
+      "clothingColors": [
+        "Bleu"
+      ],
+      "role": "Acolyte",
+      "parutionYear": 1992,
+      "gender": "Masculin",
+      "hairColors": [
+        "Noir"
+      ],
+      "species": "Génie",
+      "continent": "Asie"
     },
     {
-    "name": "Pocahontas",
-    "clothingColor": "Beige",
-    "role": "Protagonist",
-    "parutionYear": 1995,
-    "gender": "Female",
-    "hairColor": "Black",
-    "continent": "North America"
+      "name": "Pocahontas",
+      "movie": "Pocahontas",
+      "clothingColors": [
+        "Beige"
+      ],
+      "role": "Héros",
+      "parutionYear": 1995,
+      "gender": "Féminin",
+      "hairColors": [
+        "Noir"
+      ],
+      "species": "Humain",
+      "continent": "Amérique du Nord"
     },
     {
-    "name": "Hercules",
-    "clothingColor": "Brown and Blue",
-    "role": "Protagonist",
-    "parutionYear": 1997,
-    "gender": "Male",
-    "hairColor": "Orange",
-    "type": "Demigod",
-    "continent": "Europe"
+      "name": "Hercule",
+      "movie": "Hercule",
+      "clothingColors": [
+        "Marron",
+        "Bleu"
+      ],
+      "role": "Héros",
+      "parutionYear": 1997,
+      "gender": "Masculin",
+      "hairColors": [
+        "Roux"
+      ],
+      "species": "Demi-dieu",
+      "continent": "Europe"
     },
     {
-    "name": "Hades",
-    "clothingColor": "Black and Blue",
-    "role": "Antagonist",
-    "parutionYear": 1997,
-    "gender": "Male",
-    "hairColor": "Blue Flames",
-    "type": "God",
-    "continent": "Europe"
+      "name": "Hadès",
+      "movie": "Hercule",
+      "clothingColors": [
+        "Noir",
+        "Bleu"
+      ],
+      "role": "Méchant",
+      "parutionYear": 1997,
+      "gender": "Masculin",
+      "hairColors": [
+        "Bleu"
+      ],
+      "species": "Dieu",
+      "continent": "Europe"
     },
     {
-    "name": "Tiana",
-    "clothingColor": "Green",
-    "role": "Protagonist",
-    "parutionYear": 2009,
-    "gender": "Female",
-    "hairColor": "Black",
-    "type": "Human",
-    "continent": "North America"
+      "name": "Tiana",
+      "movie": "La Princesse et la Grenouille",
+      "clothingColors": [
+        "Vert"
+      ],
+      "role": "Héros",
+      "parutionYear": 2009,
+      "gender": "Féminin",
+      "hairColors": [
+        "Noir"
+      ],
+      "species": "Humain",
+      "continent": "Amérique du Nord"
     },
     {
-    "name": "Rapunzel",
-    "clothingColor": "Purple",
-    "role": "Protagonist",
-    "parutionYear": 2010,
-    "gender": "Female",
-    "hairColor": "Blonde",
-    "type": "Magical Human",
-    "continent": "Europe"
+      "name": "Raiponce",
+      "movie": "Raiponce",
+      "clothingColors": [
+        "Violet"
+      ],
+      "role": "Héros",
+      "parutionYear": 2010,
+      "gender": "Féminin",
+      "hairColors": [
+        "Blond"
+      ],
+      "species": "Humain magique",
+      "continent": "Europe"
     },
     {
-    "name": "Moana",
-    "clothingColor": "Red and Beige",
-    "role": "Protagonist",
-    "parutionYear": 2016,
-    "gender": "Female",
-    "hairColor": "Brown",
-    "type": "Human",
-    "continent": "Oceania"
+      "name": "Vaiana",
+      "movie": "Vaiana",
+      "clothingColors": [
+        "Rouge",
+        "Beige"
+      ],
+      "role": "Héros",
+      "parutionYear": 2016,
+      "gender": "Féminin",
+      "hairColors": [
+        "Brun"
+      ],
+      "species": "Humain",
+      "continent": "Océanie"
     },
     {
-    "name": "Maui",
-    "clothingColor": "Brown",
-    "role": "Sidekick",
-    "parutionYear": 2016,
-    "gender": "Male",
-    "hairColor": "Black",
-    "type": "Demigod",
-    "continent": "Oceania"
+      "name": "Maui",
+      "movie": "Vaiana",
+      "clothingColors": [
+        "Marron"
+      ],
+      "role": "Acolyte",
+      "parutionYear": 2016,
+      "gender": "Masculin",
+      "hairColors": [
+        "Noir"
+      ],
+      "species": "Demi-dieu",
+      "continent": "Océanie"
     },
     {
-    "name": "Scar",
-    "clothingColor": "Brown and Black",
-    "role": "Antagonist",
-    "parutionYear": 1994,
-    "gender": "Male",
-    "hairColor": "Black",
-    "type": "Lion",
-    "continent": "Africa"
+      "name": "Scar",
+      "movie": "Le Roi lion",
+      "clothingColors": [
+        "Marron",
+        "Noir"
+      ],
+      "role": "Méchant",
+      "parutionYear": 1994,
+      "gender": "Masculin",
+      "hairColors": [
+        "Noir"
+      ],
+      "species": "Lion",
+      "continent": "Afrique"
     },
     {
-    "name": "Peter Pan",
-    "clothingColor": "Green",
-    "role": "Protagonist",
-    "parutionYear": 1953,
-    "gender": "Male",
-    "hairColor": "Red",
-    "type":"Enchanted human",
-    "continent": "Europe"
+      "name": "Peter Pan",
+      "movie": "Peter Pan",
+      "clothingColors": [
+        "Vert"
+      ],
+      "role": "Héros",
+      "parutionYear": 1953,
+      "gender": "Masculin",
+      "hairColors": [
+        "Roux"
+      ],
+      "species": "Humain magique",
+      "continent": "Europe"
     },
     {
-    "name": "Captain Hook",
-    "clothingColor": "Red",
-    "role": "Antagonist",
-    "parutionYear": 1953,
-    "gender": "Male",
-    "hairColor": "Black",
-    "type": "Human",
-    "continent": "Europe"
-},
-    {
-    "name": "Pascal",
-    "clothingColor": "Green",
-    "role": "Companion",
-    "parutionYear": 2010,
-    "gender": "Male",
-    "hairColor": "None",
-    "type": "Chameleon",
-    "continent": "Europe"
+      "name": "Capitaine Crochet",
+      "movie": "Peter Pan",
+      "clothingColors": [
+        "Rouge"
+      ],
+      "role": "Méchant",
+      "parutionYear": 1953,
+      "gender": "Masculin",
+      "hairColors": [
+        "Noir"
+      ],
+      "species": "Humain",
+      "continent": "Europe"
     },
     {
-    "name": "Meeko",
-    "clothingColor": "Grey and Black",
-    "role": "Companion",
-    "parutionYear": 1995,
-    "gender": "Male",
-    "hairColor": "Grey",
-    "type": "Raccoon",
-    "continent": "North America"
+      "name": "Pascal",
+      "movie": "Raiponce",
+      "clothingColors": [
+        "Vert"
+      ],
+      "role": "Compagnon",
+      "parutionYear": 2010,
+      "gender": "Masculin",
+      "hairColors": [
+        "Aucun"
+      ],
+      "species": "Caméléon",
+      "continent": "Europe"
     },
     {
-    "name": "Abu",
-    "clothingColor": "Brown",
-    "role": "Companion",
-    "parutionYear": 1992,
-    "gender": "Male",
-    "hairColor": "Brown",
-    "type": "Monkey",
-    "continent": "Asia"
+      "name": "Meeko",
+      "movie": "Pocahontas",
+      "clothingColors": [
+        "Gris",
+        "Noir"
+      ],
+      "role": "Compagnon",
+      "parutionYear": 1995,
+      "gender": "Masculin",
+      "hairColors": [
+        "Gris"
+      ],
+      "species": "Raton laveur",
+      "continent": "Amérique du Nord"
     },
     {
-    "name": "Sébastien",
-    "clothingColor": "Red",
-    "role": "Companion",
-    "parutionYear": 1989,
-    "gender": "Male",
-    "hairColor": "None",
-    "type": "Crab",
-    "continent": "South America"
+      "name": "Abu",
+      "movie": "Aladdin",
+      "clothingColors": [
+        "Marron"
+      ],
+      "role": "Compagnon",
+      "parutionYear": 1992,
+      "gender": "Masculin",
+      "hairColors": [
+        "Brun"
+      ],
+      "species": "Singe",
+      "continent": "Asie"
     },
     {
-    "name": "Flounder",
-    "clothingColor": "Yellow and Blue",
-    "role": "Companion",
-    "parutionYear": 1989,
-    "gender": "Male",
-    "hairColor": "None",
-    "type": "Dog",
-    "continent": "Caribbean"
+      "name": "Sébastien",
+      "movie": "La Petite Sirène",
+      "clothingColors": [
+        "Rouge"
+      ],
+      "role": "Compagnon",
+      "parutionYear": 1989,
+      "gender": "Masculin",
+      "hairColors": [
+        "Aucun"
+      ],
+      "species": "Crabe",
+      "continent": "Europe"
     },
     {
-    "name": "Mushu",
-    "clothingColor": "Red and Yellow",
-    "role": "Companion",
-    "parutionYear": 1998,
-    "gender": "Male",
-    "hairColor": "None",
-    "type": "Dragon",
-    "continent": "Asia"
+      "name": "Polochon",
+      "movie": "La Petite Sirène",
+      "clothingColors": [
+        "Jaune",
+        "Bleu"
+      ],
+      "role": "Compagnon",
+      "parutionYear": 1989,
+      "gender": "Masculin",
+      "hairColors": [
+        "Aucun"
+      ],
+      "species": "Poisson",
+      "continent": "Europe"
     },
     {
-    "name": "Timon",
-    "clothingColor": "Beige and Brown",
-    "role": "Companion",
-    "parutionYear": 1994,
-    "gender": "Male",
-    "hairColor": "Brown",
-    "type": "Meerkat",
-    "continent": "Africa"
+      "name": "Mushu",
+      "movie": "Mulan",
+      "clothingColors": [
+        "Rouge",
+        "Jaune"
+      ],
+      "role": "Compagnon",
+      "parutionYear": 1998,
+      "gender": "Masculin",
+      "hairColors": [
+        "Aucun"
+      ],
+      "species": "Dragon",
+      "continent": "Asie"
     },
     {
-    "name": "Pumbaa",
-    "clothingColor": "Brown",
-    "role": "Companion",
-    "parutionYear": 1994,
-    "gender": "Male",
-    "hairColor": "Brown",
-    "type": "Warthog",
-    "continent": "Africa"
+      "name": "Timon",
+      "movie": "Le Roi lion",
+      "clothingColors": [
+        "Beige",
+        "Marron"
+      ],
+      "role": "Compagnon",
+      "parutionYear": 1994,
+      "gender": "Masculin",
+      "hairColors": [
+        "Roux"
+      ],
+      "species": "Suricate",
+      "continent": "Afrique"
     },
     {
-    "name": "Olaf",
-    "clothingColor": "White",
-    "role": "Companion",
-    "parutionYear": 2013,
-    "gender": "Male",
-    "hairColor": "None",
-    "type": "Snowman",
-    "continent": "Europe"
+      "name": "Pumbaa",
+      "movie": "Le Roi lion",
+      "clothingColors": [
+        "Marron"
+      ],
+      "role": "Compagnon",
+      "parutionYear": 1994,
+      "gender": "Masculin",
+      "hairColors": [
+        "Roux"
+      ],
+      "species": "Phacochère",
+      "continent": "Afrique"
     },
     {
-    "name": "Pegasus",
-    "clothingColor": "White",
-    "role": "Companion",
-    "parutionYear": 1997,
-    "gender": "Male",
-    "hairColor": "Blue",
-    "type": "Flying horse",
-    "continent": "Europe"
+      "name": "Olaf",
+      "movie": "La Reine des neiges",
+      "clothingColors": [
+        "Blanc"
+      ],
+      "role": "Compagnon",
+      "parutionYear": 2013,
+      "gender": "Masculin",
+      "hairColors": [
+        "Aucun"
+      ],
+      "species": "Bonhomme de neige",
+      "continent": "Europe"
+    },
+    {
+      "name": "Pégase",
+      "movie": "Hercule",
+      "clothingColors": [
+        "Blanc"
+      ],
+      "role": "Compagnon",
+      "parutionYear": 1997,
+      "gender": "Masculin",
+      "hairColors": [
+        "Bleu"
+      ],
+      "species": "Cheval ailé",
+      "continent": "Europe"
     }
-]
+  ]
 }

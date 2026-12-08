@@ -1,12 +1,12 @@
 /*================================================================================================*/
 /** LAYOUT **/
 /*================================================================================================*/
-body, #root, main, header, footer, header > div {
-  min-width: 340px;
+body, #root, main, header, footer {
+  min-width: 320px;
   display: flex;
   align-items: center;
 }
-body, #root, header, footer, header > div {
+body, #root, header, footer {
   justify-content: center;
 }
 main {
@@ -23,19 +23,16 @@ main {
 /** SCALING **/
 /*================================================================================================*/
 #root {
+  margin: 0 auto;
+  width: 100%;
   max-width: 1280px;
-  min-height: 900px;
-  header {
-    height: 25%;
-  }
-  main {
-    height: 65%;
-  }
-  footer {
-    height: 10%;
-  }
+  min-height: 100vh;
   main, header, footer {
     width: 100%;
+  }
+  main {
+    flex: 1;
+    padding: 0 1rem;
   }
 }
 /*================================================================================================*/
@@ -63,4 +60,25 @@ h2 {
 }
 a:hover {
   color: var(--accent-color);
+}
+h2 {
+  margin: 0.5em 0;
+  text-align: center;
+  font-size: clamp(1.2rem, 4.5vw, 1.6rem);
+}
+strong {
+  color: var(--accent-color);
+}
+/*================================================================================================*/
+/** ACCESSIBILITY **/
+/*================================================================================================*/
+:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }

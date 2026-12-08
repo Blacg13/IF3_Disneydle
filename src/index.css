@@ -52,17 +52,18 @@
 }
 @font-face {
   font-family: 'waltograph';
-  src: url("/src/assets/fonts/waltograph/waltographUI.ttf") format("truetype");
+  font-display: swap;
+  src: url("./assets/fonts/waltograph/waltographUI.ttf") format("truetype");
 }
 @font-face {
   font-family: 'random-wednesday';
-  src: url("/src/assets/fonts/Random Wednesday.ttf") format("truetype");
+  font-display: swap;
+  src: url("./assets/fonts/Random Wednesday.ttf") format("truetype");
 }
 /*================================================================================================*/
 /** Custom properties : COLORS **/
 /*================================================================================================*/
 :root {
-  /* todo */
   --white-color: #F8F3F2;
   /* --white-color: #FBFBFB; */
   --black-color: #171512;
@@ -75,13 +76,24 @@
   --accent-bg-color: rgba(255, 215, 0, 0.8);
   --green-color: #1B998B;
   --red-color: #EF767A;
+  --orange-color: #F4A259;
 }
 /*================================================================================================*/
 /** BACKGROUND IMG **/
 /*================================================================================================*/
 body {
+  margin: 0;
   min-height: 100vh;
-  background-image: url('/src/assets/disney-castle.png');
-  background-position: left center;
+  background-color: var(--primary-color);
+  background-image: url('./assets/disney-castle.webp');
+  background-position: left top;
   background-repeat: repeat-y;
+}
+@media (max-width: 700px) {
+  body {
+    /* Sur mobile, on cadre l'image sur le château et elle reste fixe */
+    background-position: 72% top;
+    background-size: auto 100vh;
+    background-attachment: fixed;
+  }
 }
