@@ -1,10 +1,10 @@
 # Disneydle ✨
 
-Un jeu « du jour » façon [Pokédle](https://pokedle.net/), mais avec l'univers Disney. Chaque jour, à minuit, trois nouvelles énigmes :
+Un jeu « du jour » façon [Pokédle](https://pokedle.net/), mais avec l'univers Disney. Chaque jour, à minuit, de nouvelles énigmes :
 
 - **Personnages** : propose un personnage, et chaque essai affiche un tableau d'indices (film, rôle, genre, espèce, tenue, cheveux, année, continent). Une case verte est juste, une case orange l'est en partie, et une flèche dit si le film est plus récent ou plus ancien.
 - **Citations** : retrouve quel personnage a prononcé la réplique du jour.
-- **Chansons** : écoute la chanson mystère. La vidéo est floue et se dévoile un peu à chaque erreur, puis un indice apparaît après trois essais.
+- **Chansons** : en pause. Pour faire deviner une chanson sans dévoiler son titre, il faudrait flouter ou masquer la vidéo YouTube, ce que les conditions d'utilisation de YouTube interdisent. Les 15 chansons (titres français et originaux) restent prêtes dans `src/data/songs.json`.
 
 Ta partie du jour est gardée dans le navigateur : si tu recharges la page, tu retrouves tes essais.
 
@@ -38,7 +38,7 @@ npm run lint     # vérification du code
 
 - **Un personnage** : ajoute un objet dans `src/data/characters.json` avec les mêmes champs que les autres (`clothingColors` et `hairColors` sont des listes).
 - **Une citation** : ajoute `{ "content": "…", "character": "…" }` dans `src/data/quotes.json`.
-- **Une chanson** : ajoute `{ "title": "…", "movie": "…", "youtubeId": "…" }` dans `src/data/songs.json`. L'identifiant YouTube est la partie après `v=` dans l'adresse de la vidéo. Certaines vidéos refusent d'être intégrées à un autre site : vérifie qu'elle se lance dans le jeu.
+- **Une chanson** : ajoute `{ "title": "titre français", "originalTitle": "titre anglais", "movie": "…", "youtubeId": "…" }` dans `src/data/songs.json`.
 
 ## Déploiement
 

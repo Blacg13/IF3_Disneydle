@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom";
 import style from "./QuizMenu.module.css";
 
-const quizzes = [
+const quizzes: { to: string; label: string; paused?: boolean }[] = [
   { to: "/characters", label: "Personnages" },
   { to: "/quotes", label: "Citations" },
-  { to: "/songs", label: "Chansons" },
+  { to: "/songs", label: "Chansons", paused: true },
 ];
 
 const QuizMenu = () => (
@@ -14,7 +14,10 @@ const QuizMenu = () => (
       <ul>
         {quizzes.map((quiz) => (
           <li key={quiz.to}>
-            <Link to={quiz.to}>{quiz.label}</Link>
+            <Link to={quiz.to}>
+              {quiz.label}
+              {quiz.paused && <small className={style.paused}> (en pause)</small>}
+            </Link>
           </li>
         ))}
       </ul>
